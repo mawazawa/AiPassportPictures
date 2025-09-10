@@ -12,10 +12,6 @@
     --brand-error: #FF4444;
   }
 
-  * {
-    @apply border-border;
-  }
-
   body {
     @apply bg-gradient-to-br from-blue-600 via-purple-600 to-pink-600 min-h-screen;
     font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
